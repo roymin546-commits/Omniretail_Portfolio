@@ -78,7 +78,6 @@ The following names are the intended portfolio package. Include the files for wh
 | `Omniretail_project.pbix` | Interactive Power BI dashboard |
 | `Omniretail_project.pdf` | Static preview of the three dashboard pages |
 | `omnireail_db.sql` | PostgreSQL database script |
-| `omniretail_db_2nd.sql` | Additional PostgreSQL database script |
 | `README.md` | Project overview and documentation |
 
 The PBIX uses a local PostgreSQL connection. To refresh it on another machine, recreate or access the appropriate database and update the source connection and credentials locally. The PDF is the portable preview and does not require a database connection.
