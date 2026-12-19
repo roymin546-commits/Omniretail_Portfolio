@@ -69,13 +69,17 @@ The following names are the intended portfolio package. Include the files for wh
 
 | File | Purpose |
 |---|---|
-| `Omniretail_Cleaned_Sales.csv` | Cleaned transactional dataset (if authorized for public sharing) |
-| `Omniretail_01_Data_Profiling.ipynb` | Python profiling and preparation evidence (optional) |
-| `Omniretail_SQL_Queries.sql` | SQL analysis queries |
-| `Omniretail_Sales_Analytics.pbix` | Interactive Power BI report |
-| `Omniretail_PowerBI_Dashboard.pdf` | Static preview of the three report pages |
-| `D07_Omniretail_Final_Analysis_Report.docx` | Detailed analysis, findings and recommendations |
-| `README.md` | Project overview |
+| D04 - SQL Database and Query Documentation | PostgreSQL database and SQL query documentation |
+| D06 - SQL Business Problem Analysis | Business questions, SQL analysis and findings |
+| `D07_Omniretail_Final_Analysis_Report (2).docx` | Final analysis report, findings and recommendations |
+| `Omniretail_01_Data_Profiling (1).ipynb` | Python data profiling, cleaning and preparation |
+| `Omniretail_Cleaned_Sales (1).csv` | Cleaned transactional dataset |
+| `Omniretail_Database_Schema.sql` | PostgreSQL database schema |
+| `Omniretail_project.pbix` | Interactive Power BI dashboard |
+| `Omniretail_project.pdf` | Static preview of the three dashboard pages |
+| `omnireail_db.sql` | PostgreSQL database script |
+| `omniretail_db_2nd.sql` | Additional PostgreSQL database script |
+| `README.md` | Project overview and documentation |
 
 The PBIX uses a local PostgreSQL connection. To refresh it on another machine, recreate or access the appropriate database and update the source connection and credentials locally. The PDF is the portable preview and does not require a database connection.
 
